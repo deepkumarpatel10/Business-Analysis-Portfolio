@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+data/
+*.pdf
+*.docx
+*.pptx
+.env
