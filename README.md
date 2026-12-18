@@ -2,6 +2,14 @@
 
 **Deep Patel** · Business analysis, data science and digital innovation
 
+## [Halifax Transit boarding and fare redesign](halifax-transit/)
+
+What if faster boarding just moves the queue to the exit?
+
+In my first term at Dalhousie University, I modelled how a bus fare change would affect riders, drivers and support staff. I proposed testing contactless boarding, distance fares and off-peak discounts in separate stages. This academic simulation includes two BPMN process maps, a seven-group impact assessment and a pilot scorecard.
+
+[Read the case study](halifax-transit/) · [Review the scorecard](halifax-transit/pilot-scorecard.md) · [Compare process maps](halifax-transit/process-design.md) · [Review the change plan](halifax-transit/change-plan.md)
+
 ## [Walmart weekly sales forecasting](walmart-sales-forecasting/)
 
 How much should a retail planner adjust last year's sales when recent weeks are running ahead or behind?
