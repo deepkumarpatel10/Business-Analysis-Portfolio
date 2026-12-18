@@ -4,7 +4,7 @@
 
 **Academic change management simulation.** I treated this first-term course project as a proposal to a transit decision-maker. It was a classroom exercise with no client engagement or live deployment. The targets below describe what a pilot would test.
 
-[Compare the BPMN maps](process-design.md) · [Explore the change plan](change-plan.md) · [Review the scorecard](pilot-scorecard.md)
+[Read the four-page PDF brief](Halifax-Transit-Case-Study.pdf) · [Compare the process maps](process-design.md) · [Explore the change plan](change-plan.md) · [Review the scorecard](pilot-scorecard.md)
 
 ## What if faster boarding just moves the queue to the exit?
 
